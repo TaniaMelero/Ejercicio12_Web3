@@ -1,0 +1,13 @@
+# Dependencias
+node_modules/
+*/node_modules/
+
+# Archivos de entorno (seguridad)
+.env
+
+# Builds de producción
+dist/
+build/
+
+# Logs
+npm-debug.log*
